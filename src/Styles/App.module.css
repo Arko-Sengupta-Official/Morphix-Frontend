@@ -1,0 +1,56 @@
+.main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+}
+
+.convertBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 40px;
+  background: var(--grad);
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 99px;
+  letter-spacing: 0.01em;
+  box-shadow: 0 0 28px rgba(139,92,246,0.35);
+  transition: opacity 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.convertBtn:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-1px);
+  box-shadow: 0 0 36px rgba(139,92,246,0.5);
+}
+
+.convertBtn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.convertBtn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.65s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }

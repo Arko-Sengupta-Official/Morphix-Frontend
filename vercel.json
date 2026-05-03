@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://morphix-backend.vercel.app/:path*"
+    }
+  ]
+}

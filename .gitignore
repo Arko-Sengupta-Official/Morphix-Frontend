@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Environment
+.env.local
+.env.*.local
+
+# Cache
+.cache/
+.vite/
+
+# Editor
+*.local
